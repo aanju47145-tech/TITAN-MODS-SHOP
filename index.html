@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0d">
+  <meta name="description" content="TNX MODS — official updates, community information and support.">
+  <title>TNX MODS | Official Website</title>
+  <style>
+    :root{--bg:#09090c;--panel:#121218;--red:#ff303b;--muted:#a7a7b2;--line:#292932}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#3a1018 0,transparent 34%),var(--bg);color:#f7f7fa;font:16px/1.6 Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#09090ceF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:1.5px}
+    .logo-img{width:48px;height:48px;object-fit:cover;border:1px solid #ff303b88;border-radius:12px;box-shadow:0 0 22px #ff303b33}
+    .brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:3px}
+    .links{display:flex;gap:24px;color:#d1d1d8;font-size:14px}.links a:hover{color:var(--red)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 12px}
+    .hero{padding:78px 0 90px;text-align:center}.hero-logo{width:min(230px,58vw);aspect-ratio:1;object-fit:cover;border-radius:24px;border:1px solid #ff303b77;box-shadow:0 0 55px #ff303b30;margin:0 auto 28px}
+    .eyebrow{color:var(--red);font-weight:800;letter-spacing:4px;font-size:12px}
+    h1{font-size:clamp(42px,8vw,82px);line-height:1.02;margin:18px 0;font-weight:950;letter-spacing:-3px}
+    h1 span{color:var(--red);text-shadow:0 0 35px #ff303b44}
+    .lead{max-width:650px;margin:0 auto;color:var(--muted);font-size:18px}
+    .actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:13px 22px;border-radius:9px;font-weight:800;border:1px solid var(--line);display:inline-block}
+    .primary{background:var(--red);border-color:var(--red);color:white}.primary:hover{background:#e51f2b}
+    .secondary:hover{border-color:var(--red)}
+    section{padding:65px 0}.section-head{text-align:center;margin-bottom:30px}
+    h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px}.sub{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:linear-gradient(145deg,#17171f,#101015);border:1px solid var(--line);border-radius:16px;padding:24px}
+    .icon{width:42px;height:42px;border-radius:12px;background:#ff303b18;color:var(--red);display:grid;place-items:center;font-size:20px;margin-bottom:15px}
+    .card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .notice{border:1px solid #ff303b55;background:#ff303b0d;border-radius:15px;padding:24px;max-width:820px;margin:auto}
+    .notice strong{color:var(--red)}
+    .contact{text-align:center;background:linear-gradient(180deg,transparent,#1b0b10)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}
+    .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:700px){.links{display:none;position:absolute;top:73px;left:0;right:0;padding:18px 4%;background:#0d0d12;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.hero{padding:78px 0 65px}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home"><img class="logo-img" src="assets/tnx-mods-logo.png" alt="TNX MODS logo"><span>TNX MODS<small>OFFICIAL COMMUNITY</small></span></a>
+  <button class="menu" id="menu" aria-label="Toggle navigation">MENU</button>
+  <div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#updates">Updates</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+  <section class="hero wrap" id="home">
+    <img class="hero-logo" src="assets/tnx-mods-logo.png" alt="TNX MODS official logo"><div class="eyebrow">WELCOME TO THE OFFICIAL WEBSITE</div>
+    <h1>WELCOME TO<br><span>TNX MODS</span></h1>
+    <p class="lead">Your central place for official announcements, community news and support. Stay connected and get updates from our official channel.</p>
+    <div class="actions"><a class="btn primary" href="https://t.me/tnxmods" target="_blank" rel="noopener">JOIN TELEGRAM ↗</a><a class="btn secondary" href="#about">EXPLORE WEBSITE</a></div>
+  </section>
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">WHO WE ARE</div><h2>About TNX MODS</h2><p class="sub">A community built around updates, information and support.</p></div>
+    <div class="notice"><strong>Official community notice</strong><p>Use this website to find official public announcements and community information. Always verify links and announcements through the official Telegram channel. Never share passwords, OTPs or sensitive account details.</p></div>
+  </div></section>
+  <section id="updates"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">WHAT'S NEW</div><h2>Latest Updates</h2><p class="sub">Important information from the TNX MODS community.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">✦</div><h3>Announcements</h3><p>Check the official Telegram channel for verified news and announcements.</p></article>
+      <article class="card"><div class="icon">◈</div><h3>Community News</h3><p>Stay informed about community notices, changes and general information.</p></article>
+      <article class="card"><div class="icon">◎</div><h3>Support</h3><p>For help, use the official contact route linked on this website.</p></article>
+    </div>
+  </div></section>
+  <section id="faq"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">HELP CENTRE</div><h2>Frequently Asked Questions</h2></div>
+    <div class="grid">
+      <article class="card"><h3>Where can I find official updates?</h3><p>Follow the official TNX MODS Telegram channel linked below.</p></article>
+      <article class="card"><h3>How do I contact support?</h3><p>Open the official Telegram channel and use its published contact information.</p></article>
+      <article class="card"><h3>How can I avoid fake accounts?</h3><p>Only trust links published on this website or the official channel. Never share OTPs or passwords.</p></article>
+    </div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="eyebrow">STAY CONNECTED</div><h2>Connect with TNX MODS</h2><p class="sub">Follow the official channel for announcements and community support.</p>
+    <div class="actions"><a class="btn primary" href="https://t.me/tnxmods" target="_blank" rel="noopener">TELEGRAM: @tnxmods ↗</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> TNX MODS. All rights reserved.</span><span>Official community information website</span></div></footer>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('menu').addEventListener('click',()=>document.getElementById('links').classList.toggle('open'));
+  document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
+</script>
+</body></html>
